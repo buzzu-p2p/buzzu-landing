@@ -1,20 +1,61 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🐝 BuzzU Landing
 
-# Run and deploy your AI Studio app
+A high-fidelity, premium landing page built with **React**, **Vite**, and **Framer Motion**. Featuring a cinematic side-split video background, glassmorphic UI elements, and a dynamic design system.
 
-This contains everything you need to run your app locally.
+## ✨ Key Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/1kOzcME0C967HDPHTexeD6hiFpmAr0f-i
+- **Cinematic Experience**: Side-split video background with real-time CSS filters.
+- **Glassmorphism**: Premium frosted-glass UI components with smooth transitions.
+- **Dynamic Themes**: Integrated theme context for seamless visual transitions.
+- **Micro-animations**: Powered by Framer Motion for a "Hyper-Premium" feel.
+- **Mobile Optimized**: Responsive design ensuring visual clarity across all devices.
 
-## Run Locally
+## 🚀 Getting Started
 
-**Prerequisites:**  Node.js
+### Prerequisites
 
+- **Node.js** (v18 or higher recommended)
+- **npm** (comes with Node.js)
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/buzzu-p2p/buzzu-landing.git
+   cd buzzu-landing
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Environment Setup**:
+   Create a `.env.local` file and add your GEMINI_API_KEY if needed:
+   ```env
+   GEMINI_API_KEY=your_api_key_here
+   ```
+
+4. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+## 🛠️ Tech Stack
+
+- **Framework**: [React 19](https://react.dev/)
+- **Bundler**: [Vite](https://vitejs.dev/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Styling**: Vanilla CSS (Custom tokens & variables)
+- **Icons**: Custom SVG icons & components
+
+## 📂 Project Structure
+
+- `components/`: Modular UI components (SocialLanding, Dashboard, etc.)
+- `styles.css`: Core design system and global styles.
+- `public/`: Assets and media.
+- `extract_songs.cjs`: Custom script for audio/video asset management.
+
+---
+
+Built for **BuzzU P2P** 🐝
